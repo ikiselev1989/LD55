@@ -7,6 +7,6 @@ COPY package.json .
 
 RUN yarn install
 
-EXPOSE 4173
+EXPOSE 80
 
-CMD yarn preview --host=0.0.0.0
+CMD ["serve", "-s", "dist", "-l", "80"]
